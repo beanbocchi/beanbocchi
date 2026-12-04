@@ -1,6 +1,7 @@
 # Hi there, I'm Khoa! 👋
 
 ![Profile views](https://komarev.com/ghpvc/?username=codeonbeans)
+[![wakatime](https://wakatime.com/badge/user/592c97c4-15ad-49cb-ac34-d607be35c524.svg)](https://wakatime.com/@592c97c4-15ad-49cb-ac34-d607be35c524)
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=82A0D8&center=true&vCenter=true&width=435&lines=Software+Engineering;Full-Stack+Developer;Always+Learning+New+Things" alt="Typing SVG" />
